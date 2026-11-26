@@ -19,9 +19,9 @@ export const siteConfig = {
   // 1. SEO & METADATA
   // =========================================================================
   seo: {
-    title: 'JS Roofing | Your Roof. Your Home. Perfected.',
+    title: 'Alpha Roofing | Your Roof. Your Home. Perfected.',
     description:
-      'Reliable roofing, flat roofs, tiled roofs, building work, and interior refits across the UK. Honest quotes and lasting craftsmanship—every time.',
+      'Reliable roofing, flat roofs, tiled roofs, building work, and interior refits across Canada. Honest quotes and lasting craftsmanship—every time.',
   },
 
   // =========================================================================
@@ -46,15 +46,15 @@ export const siteConfig = {
   // 3. BRAND & CONTACT DETAILS
   // =========================================================================
   brand: {
-    name: 'JS Roofing',
-    shortName: 'JS Roofing',
-    tagline: 'JS Roofing',
+    name: 'Alpha Roofing',
+    shortName: 'Alpha Roofing',
+    tagline: 'Alpha Roofing',
     logoPath: '/assets/logo.png',
-    phoneDisplay: '+44 0000 000000',
-    phoneHref: 'tel:+440000000000',
-    email: 'hello@jsroofing-placeholder.co.uk',
-    address: 'United Kingdom',
-    serviceArea: 'United Kingdom',
+    phoneDisplay: '+1 (000) 000-0000',
+    phoneHref: 'tel:+10000000000',
+    email: 'hello@alpharoofing-placeholder.ca',
+    address: 'Canada',
+    serviceArea: 'Canada',
     hours: 'Mon–Sat 8am–6pm',
   },
 
@@ -81,7 +81,7 @@ export const siteConfig = {
   hero: {
     headline: 'Your Roof. Your Home. Perfected.',
     subheadline:
-      'Reliable roofing, flat roofs, tiled roofs, building work, and interior refits across the UK. Honest quotes and lasting craftsmanship—every time.',
+      'Reliable roofing, flat roofs, tiled roofs, building work, and interior refits across Canada. Honest quotes and lasting craftsmanship—every time.',
     ctaLabel: 'Get a free quote',
     imagePath:
       'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85',
@@ -102,7 +102,7 @@ export const siteConfig = {
   // 7. WHY CHOOSE US
   // =========================================================================
   whyChooseUs: {
-    eyebrow: 'The JS Roofing Difference',
+    eyebrow: 'The Alpha Roofing Difference',
     heading: 'Roofing Expertise, Without The Runaround.',
     subheadline:
       'A straightforward, dependable approach to every roof and building project we take on.',
@@ -110,7 +110,7 @@ export const siteConfig = {
     cards: [
       {
         title: 'Qualified & insured',
-        desc: 'Every project is carried out by experienced UK roofing and building specialists.',
+        desc: 'Every project is carried out by experienced Canadian roofing and building specialists.',
         icon: ShieldCheck,
         badgeBg: 'bg-amber-500',
         image:
@@ -118,7 +118,7 @@ export const siteConfig = {
         stagger: 'md:mt-0',
       },
       {
-        title: 'Built for UK weather',
+        title: 'Built for Canadian weather',
         desc: 'Durable materials and proven systems engineered to withstand heavy rain, wind, and harsh sun.',
         icon: CloudRain,
         badgeBg: 'bg-sky-500',
@@ -153,7 +153,7 @@ export const siteConfig = {
   services: {
     eyebrow: 'What We Do',
     heading: 'Every Property Deserves A Solid Roof.',
-    subheadline: 'Complete roofing, building, and interior solutions for homeowners across the UK.',
+    subheadline: 'Complete roofing, building, and interior solutions for homeowners across Canada.',
     featuredCtaLabel: 'Book Now',
     items: [
       {
@@ -279,21 +279,21 @@ export const siteConfig = {
       {
         initials: 'JM',
         name: 'Placeholder Review — J.M.',
-        area: 'UK Homeowner',
+        area: 'Canadian Homeowner',
         text: 'Placeholder testimonial: Replace with a real customer review describing punctuality, tidy workmanship, and roof quality.',
         rating: '5.0',
       },
       {
         initials: 'SC',
         name: 'Placeholder Review — S.C.',
-        area: 'UK Homeowner',
+        area: 'Canadian Homeowner',
         text: 'Placeholder testimonial: Replace with a real customer review highlighting flat roofing or tiled roof replacement.',
         rating: '5.0',
       },
       {
         initials: 'DK',
         name: 'Placeholder Review — D.K.',
-        area: 'UK Homeowner',
+        area: 'Canadian Homeowner',
         text: 'Placeholder testimonial: Replace with a real customer review covering building work, decorating, or interior refits.',
         rating: '5.0',
       },
@@ -326,7 +326,7 @@ export const siteConfig = {
       },
       {
         q: 'Can you also take care of building work and interior refits?',
-        a: 'Yes. Alongside roofing, JS Roofing carries out general building work, painting and decorating, and full interior refits.',
+        a: 'Yes. Alongside roofing, Alpha Roofing carries out general building work, painting and decorating, and full interior refits.',
       },
       {
         q: 'Are your quotes free and without obligation?',
@@ -342,7 +342,7 @@ export const siteConfig = {
     eyebrow: 'Your Roof. Our Craft.',
     heading: 'Ready To Protect Your Home?',
     subheadline:
-      'Request your free, no-obligation quote today from experienced UK roofing and building specialists.',
+      'Request your free, no-obligation quote today from experienced Canadian roofing and building specialists.',
     ctaLabel: 'Get a free quote',
     trustPoints: [
       { label: 'Qualified & insured', icon: ShieldCheck, badgeBg: 'bg-emerald-500' },
@@ -359,7 +359,7 @@ export const siteConfig = {
       'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=80',
     imageAlt: 'Tiled roof',
     description:
-      'JS Roofing — trusted UK roofing, building, and interior refit specialists.',
+      'Alpha Roofing — trusted Canadian roofing, building, and interior refit specialists.',
     links: [
       { label: 'Home', href: '#top' },
       { label: 'Services', href: '#services' },

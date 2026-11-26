@@ -136,7 +136,7 @@ export default function App() {
             <img
               src={brand.logoPath}
               alt={brand.name}
-              className="h-11 w-11 rounded-full object-cover"
+              className="h-12 w-auto rounded-lg object-contain bg-white px-2 py-1"
             />
           </a>
 
@@ -567,7 +567,7 @@ export default function App() {
               <img
                 src={brand.logoPath}
                 alt={brand.name}
-                className="h-11 w-11 rounded-full object-cover"
+                className="h-12 w-auto rounded-lg object-contain bg-white px-2 py-1"
               />
               <p className="mt-3 text-sm text-white/70 leading-relaxed">{footer.description}</p>
             </div>
