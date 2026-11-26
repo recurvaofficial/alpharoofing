@@ -19,7 +19,7 @@ export const siteConfig = {
   // 1. SEO & METADATA
   // =========================================================================
   seo: {
-    title: 'Skyline Roofing | Your Roof. Your Home. Perfected.',
+    title: 'JS Roofing | Your Roof. Your Home. Perfected.',
     description:
       'Reliable roofing, flat roofs, tiled roofs, building work, and interior refits across the UK. Honest quotes and lasting craftsmanship—every time.',
   },
@@ -46,13 +46,13 @@ export const siteConfig = {
   // 3. BRAND & CONTACT DETAILS
   // =========================================================================
   brand: {
-    name: 'Skyline Roofing',
-    shortName: 'Skyline Roofing',
-    tagline: 'Skyline Roofing',
+    name: 'JS Roofing',
+    shortName: 'JS Roofing',
+    tagline: 'JS Roofing',
     logoPath: '/assets/logo.png',
     phoneDisplay: '+44 0000 000000',
     phoneHref: 'tel:+440000000000',
-    email: 'hello@skylineroofing-placeholder.co.uk',
+    email: 'hello@jsroofing-placeholder.co.uk',
     address: 'United Kingdom',
     serviceArea: 'United Kingdom',
     hours: 'Mon–Sat 8am–6pm',
@@ -102,7 +102,7 @@ export const siteConfig = {
   // 7. WHY CHOOSE US
   // =========================================================================
   whyChooseUs: {
-    eyebrow: 'The Skyline Roofing Difference',
+    eyebrow: 'The JS Roofing Difference',
     heading: 'Roofing Expertise, Without The Runaround.',
     subheadline:
       'A straightforward, dependable approach to every roof and building project we take on.',
@@ -326,7 +326,7 @@ export const siteConfig = {
       },
       {
         q: 'Can you also take care of building work and interior refits?',
-        a: 'Yes. Alongside roofing, Skyline Roofing carries out general building work, painting and decorating, and full interior refits.',
+        a: 'Yes. Alongside roofing, JS Roofing carries out general building work, painting and decorating, and full interior refits.',
       },
       {
         q: 'Are your quotes free and without obligation?',
@@ -359,7 +359,7 @@ export const siteConfig = {
       'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=80',
     imageAlt: 'Tiled roof',
     description:
-      'Skyline Roofing — trusted UK roofing, building, and interior refit specialists.',
+      'JS Roofing — trusted UK roofing, building, and interior refit specialists.',
     links: [
       { label: 'Home', href: '#top' },
       { label: 'Services', href: '#services' },
